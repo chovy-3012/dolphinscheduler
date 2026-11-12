@@ -44,6 +44,7 @@ type IDataBase =
   | 'K8S'
   | 'ALIYUN_SERVERLESS_SPARK'
   | 'DOLPHINDB'
+  | 'NEBULAGRAPH'
 
 type IDataBaseLabel =
   | 'MYSQL'

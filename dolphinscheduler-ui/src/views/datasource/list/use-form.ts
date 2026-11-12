@@ -500,6 +500,11 @@ export const datasourceType: IDataBaseOptionKeys = {
     value: 'DOLPHINDB',
     label: 'DOLPHINDB',
     defaultPort: 8848
+  },
+  NEBULAGRAPH: {
+    value: 'NEBULAGRAPH',
+    label: 'NEBULAGRAPH',
+    defaultPort: 9669
   }
 }
 
